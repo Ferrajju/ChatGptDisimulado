@@ -1,4 +1,5 @@
-import type { Metadata } from "next"
+import type React from "react"
+import type { Metadata, Viewport } from "next"
 import "./globals.css"
 
 export const metadata: Metadata = {
@@ -12,7 +13,12 @@ export const metadata: Metadata = {
       },
     ],
   },
-    generator: 'v0.app'
+  generator: "v0.app",
+}
+
+export const viewport: Viewport = {
+  themeColor: "#1f1f1f",
+  colorScheme: "dark",
 }
 
 export default function RootLayout({
@@ -21,7 +27,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="es">
+    <html lang="es" className="bg-g-bg">
       <body>{children}</body>
     </html>
   )

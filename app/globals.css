@@ -86,7 +86,23 @@
   * {
     @apply border-border;
   }
+  :root {
+    --g-bg: #1f1f1f;
+    --g-surface: #303134;
+    --g-surface-hover: #3c4043;
+    --g-border: #3c4043;
+    --g-text: #e8eaed;
+    --g-text-2: #bdc1c6;
+    --g-muted: #9aa0a6;
+    --g-link: #99c3ff;
+    --g-accent: #8ab4f8;
+    --g-footer: #171717;
+  }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-g-bg text-g-text;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  input[type="search"]::-webkit-search-cancel-button {
+    display: none;
   }
 }

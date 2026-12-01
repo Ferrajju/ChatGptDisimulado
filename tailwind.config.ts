@@ -13,6 +13,18 @@ const config: Config = {
   theme: {
   	extend: {
   		colors: {
+  			g: {
+  				bg: 'var(--g-bg)',
+  				surface: 'var(--g-surface)',
+  				'surface-hover': 'var(--g-surface-hover)',
+  				border: 'var(--g-border)',
+  				text: 'var(--g-text)',
+  				'text-2': 'var(--g-text-2)',
+  				muted: 'var(--g-muted)',
+  				link: 'var(--g-link)',
+  				accent: 'var(--g-accent)',
+  				footer: 'var(--g-footer)'
+  			},
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',
   			card: {
