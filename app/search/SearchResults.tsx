@@ -21,11 +21,12 @@ async function getChatGPTResponse(query: string): Promise<string> {
       body: JSON.stringify({ query }),
     })
 
+    const data: ChatGPTResponse = await response.json().catch(() => ({}))
+
     if (!response.ok) {
-      throw new Error(`HTTP error! status: ${response.status}`)
+      throw new Error(data.error || `HTTP error! status: ${response.status}`)
     }
 
-    const data: ChatGPTResponse = await response.json()
     if (!data.response) {
       throw new Error("No se recibió respuesta")
     }
